@@ -1,0 +1,70 @@
+## History of changes since monkey review
+
+Current version: [List of Accessibility Courses](https://wai-course-list.netlify.app/course-list/submit-a-resource)
+
+### Overall
+* Audience
+  * Included a "General" option
+* Format - Changed to:
+  * Face-to-face: participants are required to attend to on-site teaching sessions
+  * Online: participants are required to attend to online teaching sessions
+  * Blended: participants are required to attend to on-site and online teaching sessions
+  * Hybrid: participants can choose to attend to on-site or online teaching sessions 
+* WAI-Curricula additional information changed to:
+  * "WAI Curricula on Web Accessibility is a framework to help you create courses on digital accessibility, or to include accessibility in other courses. WAI Curricula provides a set of learning outcomes, topics and assessment ideas covering accessibility foundations that apply broadly, and specific skills for developers, designers and content authors. [See more information about WAI Curricula Modules](https://www.w3.org/WAI/curricula/).
+If applicable, indicate the WAI Curricula modules that your resource covers."
+
+
+### List of Accessibility Courses
+* Included access keys:
+  * r - results
+  * f - filters
+* Introduction text revised to say "web and digital accessibility" instead "web accessibility"
+* Information on how to edit or remove courses is now provided
+  * "If you wish to update any information or remove a course included in this list, please contact us via e-mail to the editors group list: [group-wai-list-courses@w3.org](mailto:group-wai-list-courses@w3.org?subject=Update%20course)"
+* Included an additional information on the filters feature to inform users that the content will be automatically updated - based on the WCAG QuickRef:
+  * “Changing filters will change the listed courses.”
+* Disclaimer note changed to:
+  * "Information on this page is submitted by providers and others. W3C does not endorse specific courses. See [Important Disclaimer](https://wai-course-list.netlify.app/course-list/#disclaimer)."
+* Changed search box placeholder to better inform users on the capabilities of this field:
+  * "Search courses by title, provider, or topic"
+* Total of courses is now always being displayed (Showing X from Y courses)
+* External link icon removed
+
+### Submit a course, training, or certification on web accessibility
+* Change information about public information to simplify and avoid technical jargons:
+  * “All information will be publicly available on our GitHub repository.”
+* Country - additional information changed to:
+  * Indicate the country or countries the provider is located in
+* Scheduling - additional information changed to:
+  * Indicate the attendance requirements for this resource. Choose as many as apply.
+* Platform - Changed the input element from a text field to a multi-line element to make it more clear that it allows additional platforms
+* Availability - changed to:
+  * From: Indicate when this resource will become available
+  * Until: If applicable, indicate the date this resource will no longer be available
+* Form button changed to:
+  * Review and submit information
+* Preview window:
+  * Top button to close window is now an X icon 
+  * Changed labels of the two bottom buttons to:
+    * Close preview and go back to the form
+    * Submit information
+* More information about the process is now provided:
+  * Guidance comments at the end of the form is now replicated at the top of the form, and at the preview
+  * Success message changed to:
+    * "Thank you for your submission. We will review the information provided and contact you shortly to clarify eventual details, or to confirm that your submission has been accepted. Submissions are expected to be published within a month. The information provided is available on our GitHub repository."
+  * Failure message changed to:
+    * "An error has occurred. Please try again and if the error continues contact us via GitHub or via e-mail to the editors group list: [group-wai-list-courses@w3.org](mailto:group-wai-list-courses@w3.org?subject=Something%20went%20wrong)"
+
+
+Open issues (on-hold or enhancements)
+* Share link with filtered state
+* Order by Level
+* Export form feature
+* Publication deadline
+
+
+
+
+
+
