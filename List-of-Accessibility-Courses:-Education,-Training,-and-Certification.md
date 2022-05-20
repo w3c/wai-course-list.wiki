@@ -29,10 +29,12 @@ Current version: [List of Accessibility Courses](https://wai-course-list.netlify
 * Expired courses - Included a note to better inform users
   * "Please note that this course may no longer be available"
 ### Submit a course, training, or certification on web accessibility
+* Information on how to update or remove courses is now provided
+  * "If you wish to update any information or remove a course included in this list, please contact us via e-mail to the editors group list: [group-wai-list-courses@w3.org](mailto:group-wai-list-courses@w3.org?subject=Update%20course)"
 * Change information about public information to simplify and avoid technical jargons:
   * “All information will be publicly available on our GitHub repository.”
 * Country - additional information changed to:
-  * Indicate the country or countries the provider is located in
+  * In which country or countries is the provider?
 * WAI-Curricula additional information changed to:
   * "WAI Curricula on Web Accessibility is a framework to help you create courses on digital accessibility, or to include accessibility in other courses. WAI Curricula provides a set of learning outcomes, topics and assessment ideas covering accessibility foundations that apply broadly, and specific skills for developers, designers and content authors. [See more information about WAI Curricula Modules](https://www.w3.org/WAI/curricula/).
 If applicable, indicate the WAI Curricula modules that your resource covers."
@@ -51,8 +53,11 @@ If applicable, indicate the WAI Curricula modules that your resource covers."
     * Submit information
 * More information about the process is now provided:
   * Guidance comments at the end of the form is now replicated at the top of the form, and at the preview
+    * "When you submit the form, we will strive to review and publish your submission within 2-4 weeks depending on the content. You will receive an email when we have reviewed your submission."
   * Success message changed to:
-    * "Thank you for your submission. We will review the information provided and contact you shortly to clarify eventual details, or to confirm that your submission has been accepted. Submissions are expected to be published within a month. The information provided is available on our GitHub repository."
+    * "Thank you for your submission. We strive to review and publish your submission within 2-4 weeks depending on the content. You will receive an email when we have reviewed your submission."
+    * Included a link to GH Repo with the following message:
+      * "We use GitHub and if you're really curious you can go to [List of Courses GitHub repository](https://github.com/w3c/wai-course-list/pulls/) to see your information (JSON format)."
   * Failure message changed to:
     * "An error has occurred. Please try again and if the error continues contact us via GitHub or via e-mail to the editors group list: [group-wai-list-courses@w3.org](mailto:group-wai-list-courses@w3.org?subject=Something%20went%20wrong)"
 
