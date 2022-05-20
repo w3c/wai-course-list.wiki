@@ -10,10 +10,6 @@ Current version: [List of Accessibility Courses](https://wai-course-list.netlify
   * Online: participants are required to attend to online teaching sessions
   * Blended: participants are required to attend to on-site and online teaching sessions
   * Hybrid: participants can choose to attend to on-site or online teaching sessions 
-* WAI-Curricula additional information changed to:
-  * "WAI Curricula on Web Accessibility is a framework to help you create courses on digital accessibility, or to include accessibility in other courses. WAI Curricula provides a set of learning outcomes, topics and assessment ideas covering accessibility foundations that apply broadly, and specific skills for developers, designers and content authors. [See more information about WAI Curricula Modules](https://www.w3.org/WAI/curricula/).
-If applicable, indicate the WAI Curricula modules that your resource covers."
-
 
 ### List of Accessibility Courses
 * Included access keys:
@@ -36,6 +32,9 @@ If applicable, indicate the WAI Curricula modules that your resource covers."
   * “All information will be publicly available on our GitHub repository.”
 * Country - additional information changed to:
   * Indicate the country or countries the provider is located in
+* WAI-Curricula additional information changed to:
+  * "WAI Curricula on Web Accessibility is a framework to help you create courses on digital accessibility, or to include accessibility in other courses. WAI Curricula provides a set of learning outcomes, topics and assessment ideas covering accessibility foundations that apply broadly, and specific skills for developers, designers and content authors. [See more information about WAI Curricula Modules](https://www.w3.org/WAI/curricula/).
+If applicable, indicate the WAI Curricula modules that your resource covers."
 * Scheduling - additional information changed to:
   * Indicate the attendance requirements for this resource. Choose as many as apply.
 * Platform - Changed the input element from a text field to a multi-line element to make it more clear that it allows additional platforms
