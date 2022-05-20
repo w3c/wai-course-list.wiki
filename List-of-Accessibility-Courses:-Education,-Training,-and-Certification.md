@@ -26,7 +26,8 @@ Current version: [List of Accessibility Courses](https://wai-course-list.netlify
   * "Search courses by title, provider, or topic"
 * Total of courses is now always being displayed (Showing X from Y courses)
 * External link icon removed
-
+* Expired courses - Included a note to better inform users
+  * "Please note that this course may no longer be available"
 ### Submit a course, training, or certification on web accessibility
 * Change information about public information to simplify and avoid technical jargons:
   * “All information will be publicly available on our GitHub repository.”
