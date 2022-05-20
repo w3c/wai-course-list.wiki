@@ -1,6 +1,6 @@
 ## History of changes since monkey review
 
-Current version: [List of Accessibility Courses](https://wai-course-list.netlify.app/course-list/submit-a-resource)
+Current version: [List of Accessibility Courses](https://wai-course-list.netlify.app/)
 
 ### Overall
 * Audience
