@@ -57,11 +57,14 @@ If applicable, indicate the WAI Curricula modules that your resource covers."
     * "An error has occurred. Please try again and if the error continues contact us via GitHub or via e-mail to the editors group list: [group-wai-list-courses@w3.org](mailto:group-wai-list-courses@w3.org?subject=Something%20went%20wrong)"
 
 
-Open issues (on-hold or enhancements)
+Open issues (enhancements or to be further discussed)
+* Publication deadline
+* Managing expired courses
+* Export form feature
 * Share link with filtered state
 * Order by Level
-* Export form feature
-* Publication deadline
+
+
 
 
 
