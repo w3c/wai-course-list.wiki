@@ -6,10 +6,10 @@ Current version: [List of Accessibility Courses](https://wai-course-list.netlify
 * Audience
   * Included a "General" option
 * Format - Changed to:
-  * Face-to-face: participants are required to attend to on-site teaching sessions
-  * Online: participants are required to attend to online teaching sessions
-  * Blended: participants are required to attend to on-site and online teaching sessions
-  * Hybrid: participants can choose to attend to on-site or online teaching sessions 
+  * Face-to-face: participants are required to attend on-site teaching sessions
+  * Online: participants are required to complete online teaching sessions
+  * Blended: participants are required to attend on-site and online teaching sessions
+  * Hybrid: participants can choose to attend on-site or online teaching sessions 
 
 ### List of Accessibility Courses
 * Included access keys:
