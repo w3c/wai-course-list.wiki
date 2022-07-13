@@ -15,9 +15,7 @@ Current version: [List of Accessibility Courses](https://wai-course-list.netlify
 * Included access keys:
   * r - results
   * f - filters
-* Introduction text revised to say "web and digital accessibility" instead "web accessibility"
-* Information on how to update or remove courses is now provided
-  * "If you wish to update any information or remove a course included in this list, please contact us via e-mail to the editors group list: [group-wai-list-courses@w3.org](mailto:group-wai-list-courses@w3.org?subject=Update%20course)"
+* Introduction text revised to say "digital accessibility" instead "web accessibility"
 * Disclaimer note changed to:
   * "Information on this page is submitted by providers and others. W3C does not endorse specific courses. See [Important Disclaimer](https://wai-course-list.netlify.app/course-list/#disclaimer)."
 * Included an additional information on the filters feature to inform users that the content will be automatically updated - based on the WCAG QuickRef:
