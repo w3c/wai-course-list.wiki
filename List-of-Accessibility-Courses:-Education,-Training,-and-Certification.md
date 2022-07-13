@@ -12,9 +12,6 @@ Current version: [List of Accessibility Courses](https://wai-course-list.netlify
   * Hybrid: participants can choose to attend on-site or online teaching sessions 
 
 ### List of Accessibility Courses
-* Included access keys:
-  * r - results
-  * f - filters
 * Introduction text revised to say "digital accessibility" instead "web accessibility"
 * Disclaimer note changed to:
   * "Information on this page is submitted by providers and others. W3C does not endorse specific courses. See [Important Disclaimer](https://wai-course-list.netlify.app/course-list/#disclaimer)."
@@ -66,6 +63,9 @@ Open issues (enhancements or to be further discussed)
 * Export form feature
 * Share link with filtered state
 * Order by Level
+* Included access keys:
+  * r - results
+  * f - filters
 
 
 
