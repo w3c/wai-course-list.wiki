@@ -1,5 +1,7 @@
 ## History of changes after Butterfly review (Course list page only)
 
+Current version: [Course List](https://deploy-preview-293--wai-course-list.netlify.app/courses/list/)
+
 * Page title modified
   * Originally: Course List of Digital Accessibility Education, Training, and Certification
   * New title: Course List - Digital Accessibility Education, Training, and Certification
