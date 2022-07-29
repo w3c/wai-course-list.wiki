@@ -1,3 +1,17 @@
+## History of changes after Butterfly review (Course list page only)
+
+* Page title modified
+  * Originally: Course List of Digital Accessibility Education, Training, and Certification
+  * New title: Course List - Digital Accessibility Education, Training, and Certification
+* Disclaimer main box order
+  * Moved to the end of the page to have a more meaningful headings order
+  * Be consistent with other WAI resources
+* "Current filter criteria" heading removed - modified to paragraph
+* "Details" link heading removed - modified to paragraph
+* Clearer dates: modified how the "Content updated" and "Listing updated" were displayed
+* New heading level 2 "Courses" for the results column
+* "Showing X from Y courses" heading removed - modified to paragraph
+
 ## History of changes since monkey review
 
 Current version: [List of Accessibility Courses](https://wai-course-list.netlify.app/)
