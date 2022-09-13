@@ -1,3 +1,16 @@
+## History of changes after Butterfly review (September 2022)
+Current version: [Course List](https://deploy-preview-339--wai-course-list.netlify.app/courses/submission/)
+
+* Combine Cost filters for "Free of charges", and "Free, with certificates for purchase" #336
+* Add scope information on the submission form #321
+* Promote W3Cx accessibility course #317
+* Update acknowledgments #328
+* Change order of Type of resource #303
+* Combine Type of resource for "Graduate program", and "Undergraduate program" #303
+* Included new field for type of registration #302
+
+
+
 ## History of changes after Butterfly review (Course list page only)
 
 Current version: [Course List](https://deploy-preview-293--wai-course-list.netlify.app/courses/list/)
