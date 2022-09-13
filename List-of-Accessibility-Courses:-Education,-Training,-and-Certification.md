@@ -1,5 +1,5 @@
 ## History of changes after Butterfly review (September 2022)
-Current version: [Course List](https://deploy-preview-339--wai-course-list.netlify.app/courses/submission/)
+Current version: [Course List](https://deploy-preview-339--wai-course-list.netlify.app/courses/)
 
 * Combine Cost filters for "Free of charges", and "Free, with certificates for purchase" #336
 * Add scope information on the submission form #321
