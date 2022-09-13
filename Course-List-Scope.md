@@ -5,9 +5,9 @@
 The Course List is intended to aggregate stand-alone and publicly available courses around the world focusing on topics related to digital accessibility. 
 
 The following courses are considered to be **outside** the scope of this resource:
+* Courses having **less** than 3 hours long
 * Courses available **only** to students enrolled in a University
 * Courses available **only** to employees of a specific company
-* Courses having **less** than 3 hours long
 * Graduate or undergraduate programs **not** focused on digital accessibility
 * Courses at a conference that **cannot** be taken without registering for the full conference
 
