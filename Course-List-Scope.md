@@ -9,8 +9,7 @@ The following courses are considered to be **outside** the scope of this resourc
 * Courses available **only** to employees of a specific company
 * Courses having **less** than 3 hours long
 * Graduate or undergraduate programs **not** focused on digital accessibility
-* Courses at conference that **cannot** be taken individually
-
+* Courses at a conference that **cannot** be taken without registering for the full conference
 
 Examples of courses and content within the scope are provided above. Submitted courses that go beyond the described scope will still be reviewed, and might be considered out of scope.
 
