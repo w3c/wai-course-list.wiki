@@ -8,8 +8,8 @@ Current version: [Course List](https://deploy-preview-339--wai-course-list.netli
 * Change order of Type of resource [#303](https://github.com/w3c/wai-course-list/issues/303)
 * Combine Type of resource for "Graduate program", and "Undergraduate program" [#303](https://github.com/w3c/wai-course-list/issues/303)
 * Included new field for type of registration [#302](https://github.com/w3c/wai-course-list/issues/302)
-
-
+* Revised date text in footer [#345](https://github.com/w3c/wai-course-list/pull/345/files)
+* Added description for social media [#341](https://github.com/w3c/wai-course-list/pull/341/files)
 
 ## History of changes after Butterfly review (Course list page only)
 
