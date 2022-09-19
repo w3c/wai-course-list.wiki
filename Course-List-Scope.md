@@ -2,27 +2,24 @@
 
 ***
 
-The Course List is intended to aggregate stand-alone and publicly available courses around the world focusing on topics related to digital accessibility. 
+This Course List includes publicly-available digital accessibility courses in any language, free or paid.
 
-The following courses are considered to be **outside** the scope of this resource:
-* Courses having **less** than 3 hours long
-* Courses available **only** to students enrolled in a University
-* Courses available **only** to employees of a specific company
-* Graduate or undergraduate programs **not** focused on digital accessibility
-* Courses at a conference that **cannot** be taken without registering for the full conference
+Courses that **will** be included on this list are:
+* Specialization, training, and professional certification courses for individuals or organizations
+* Full graduate or undergraduate degree programs focused on digital accessibility
+* Individual courses that are part of a larger graduate or undergraduate program that can be taken without requiring the student to be enrolled in the program
 
-Examples of courses and content within the scope are provided above. Submitted courses that go beyond the described scope will still be reviewed, and might be considered out of scope.
-
-## Examples of courses _within_ the scope
-* graduate or undergraduate programs focused on digital accessibility
-* individual courses focused on digital accessibility within a graduate or undergraduate larger program that can be taken individually, that is, without requiring students to be enrolled in a University.
-* specialization courses focused on digital accessibility
-* training courses focused on digital accessibility
-* professional certification on digital accessibility
-* courses at conferences that can be taken individually
+Courses that **will not** be included in this list:
 
 
-## Examples of content within the scope
+Cours* es that are less than 3 hours long
+* Courses that are available only to employees of a specific company, or enrolled students at a university
+* Conference sessions and presentations
+* Courses offered at a conference that cannot be taken without registering for the full conference
+* Submitted courses that go beyond the described scope will still be reviewed, and might be considered out of scope.
+
+Courses that **will** be included on this list are courses addressing:
+
 * web content 
 * digital documents available online
 * mobile applications
