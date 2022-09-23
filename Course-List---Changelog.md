@@ -1,5 +1,13 @@
-## History of changes after Butterfly review (September 2022)
-Current version: [Course List](https://deploy-preview-339--wai-course-list.netlify.app/courses/list/)
+[Course List](https://www.w3.org/WAI/courses/list/)
+
+## History of changes after Butterfly review - September 2022
+
+* Updated readme to provide the links to the Course List and submission form [#359](https://github.com/w3c/wai-course-list/issues/359)
+* Included information on the submission form about how to address courses in a language other than English [#347](https://github.com/w3c/wai-course-list/issues/347)
+* Bug fixes [#342](https://github.com/w3c/wai-course-list/issues/342)
+
+
+***
 
 * Combine Cost filters for "Free of charges", and "Free, with certificates for purchase" [#336](https://github.com/w3c/wai-course-list/issues/336)
 * Add scope information on the submission form [#321](https://github.com/w3c/wai-course-list/issues/321)
