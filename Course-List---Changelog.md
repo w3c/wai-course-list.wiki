@@ -1,6 +1,6 @@
 [Course List](https://www.w3.org/WAI/courses/list/)
 
-### Bug fixes - May 2023
+## Bug fixes - May 2023
 * Organize courses in different languages [#431](https://github.com/w3c/wai-course-list/pull/431)
   * Created two new fields on submission files in case English translation is needed: `english_title` and `original_lang_title`. In the case of `english_title` not empty, it creates a span with the value of `original_lang_title`. This guarantees that the title value will remain in its original and unaltered form, ensuring its integrity for features such as sorting.
 * Fix sorting [#436](https://github.com/w3c/wai-course-list/pull/436)
