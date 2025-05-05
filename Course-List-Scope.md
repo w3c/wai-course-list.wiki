@@ -11,8 +11,7 @@ Courses that **will** be included on this list are:
 
 Courses that **will not** be included in this list:
 
-
-Cours* es that are less than 3 hours long
+* Courses that are less than 3 hours long
 * Courses that are available only to employees of a specific company, or enrolled students at a university
 * Conference sessions and presentations
 * Courses offered at a conference that cannot be taken without registering for the full conference
