@@ -1,7 +1,3 @@
-**_This section is a rough draft in progress..._**
-
-***
-
 This Course List includes publicly-available digital accessibility courses in any language, free or paid.
 
 Courses that **will** be included on this list are:
