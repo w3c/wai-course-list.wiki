@@ -13,8 +13,8 @@ If a provider opens a PR directly, ask them to use the submission form instead (
 
 ## Reviewers
 
-- Léticia (Portugal) — lspereira@fe.up.pt 
-- Tamsin (WAI) — [tamsin@w3.org](mailto:tamsin@w3.org)
+- [Léticia](mailto:lspereira@fe.up.pt) (Portugal) 
+- [Tamsin](mailto:tamsin@w3.org) (WAI)
 
 ## Review process
 
