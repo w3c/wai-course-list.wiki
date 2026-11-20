@@ -15,12 +15,12 @@ If a provider opens a PR directly, ask them to use the submission form instead (
 
 ## Reviewers
 
-- [Léticia](mailto:lspereira@fe.up.pt) (Portugal) 
+- [Letícia](mailto:lspereira@fe.up.pt) (University of Porto, Portugal) 
 - [Tamsin](mailto:tamsin@w3.org) (WAI)
 
 ## Review process
 
-Initial review — Léticia 
+Initial review — Letícia 
 
 - Review new submissions and clarify any questions with the course provider, copying in [group-wai-list-courses@w3.org](mailto:group-wai-list-courses@w3.org).
 - Review includes checking that:
@@ -29,13 +29,13 @@ Initial review — Léticia
   - information submitted is accurate, reliable, and useful to users.
   - course information is consistent with the information on the provider's website.
 
-## Handover for WAI review — Léticia 
+## Handover for WAI review — Letícia 
 
 Once a submission is ready for WAI review:
 
 - Assign the GitHub pull request (PR) to Tamsin.
 - Move the corresponding item to "Team review" on the [Accessibility Course List submissions project board](https://github.com/orgs/w3c/projects/200/views/2).
-- For grey areas: Contact Tamsin to  confirm if the tool should be considered out of scope.
+- For grey areas: Contact Tamsin to confirm if the tool should be considered out of scope.
 
 ## WAI review — Tamsin 
 
@@ -43,7 +43,7 @@ Review the submission to verify that the:
 - course meets the Course List scope
 - listing is displaying correctly
 
-## Clarifications —  Tamsin and Léticia
+## Clarifications —  Tamsin and Letícia
 
 If Tamsin identifies anything that needs clarification, she contacts Leticia, who follows up with the course provider.
 
@@ -67,7 +67,7 @@ When the PR is merged in wai-course-list:
 - **Note:** Rémi only skims the preview to make sure nothing is broken.
 - Aim to publish the course listing within three business days of the PR being merged.
 
-## Out-of-scope submissions — Léticia 
+## Out-of-scope submissions — Letícia 
 
 If a course is determined to be out of scope:
 
