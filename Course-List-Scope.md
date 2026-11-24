@@ -4,6 +4,7 @@ Courses that **will** be included on this list are:
 * Specialization, training, and professional certification courses for individuals or organizations
 * Full graduate or undergraduate degree programs focused on digital accessibility
 * Individual courses that are part of a larger graduate or undergraduate program that can be taken without requiring the student to be enrolled in the program
+* Courses that meet the above criteria with a total estimated learning time of at least three hours, including activities such as watching videos, reading supporting materials, completing exercises, and taking quizzes or assessments. 
 
 Courses that **will not** be included in this list:
 
